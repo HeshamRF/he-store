@@ -6,3 +6,4 @@ window.HE_CONFIG = {
   STORE_URL: "https://handestore.blogspot.com/",
   CURRENCY: "ج.م"
 };
+
